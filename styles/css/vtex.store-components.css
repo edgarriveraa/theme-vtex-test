@@ -1,0 +1,23 @@
+.imageElement--img-tooltip {
+  position: relative;
+}
+/* contenedor */
+.imageElement--img-tooltip::after {
+  content: "Texto tooltip";
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: black;
+  color: white;
+  padding: 6px 10px;
+  font-size: 12px;
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.3s;
+}
+
+/* hover */
+.imageElement--img-tooltip:hover::after {
+  opacity: 1;
+}

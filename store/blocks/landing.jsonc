@@ -1,0 +1,135 @@
+{
+    "store.custom#landing": {
+        "blocks": [
+            "list-context.media-list#slider-principal",
+            // "custom-tabs-slider",
+            "rich-text#landing",
+            "slider-layout#four-cols"
+        ]
+    },
+    "custom-tabs-slider": {},
+    "list-context.media-list#slider-principal": {
+        "children": [
+            "slider-layout#slider-principal"
+        ],
+        "props": {
+            "height": 720,
+            "mediaList": [
+                {
+                    "image": "https://storecomponents.vteximg.com.br/arquivos/banner-principal.png",
+                    "mobileImage": "https://storecomponents.vteximg.com.br/arquivos/banner-principal-mobile.jpg"
+                },
+                {
+                    "image": "https://storecomponents.vteximg.com.br/arquivos/banner.jpg",
+                    "mobileImage": "https://storecomponents.vteximg.com.br/arquivos/banner-principal-mobile.jpg"
+                }
+            ]
+        }
+    },
+    "slider-layout#slider-principal": {
+        "props": {
+            "itemsPerPage": 1,
+            "infinite": true,
+            "showNavigationArrows": "desktopOnly",
+            "blockClass": "carousel"
+        }
+    },
+    "rich-text#landing": {
+        "props": {
+            "text": "NEW ARRIVALS",
+            "textAlignment": "CENTER",
+            "textPosition": "CENTER",
+            "blockClass": "landing-title-section"
+        }
+    },
+    "slider-layout#four-cols": {
+        "props": {
+            "itemsPerPage": {
+                "desktop": 4,
+                "tablet": 2,
+                "phone": 1
+            },
+            "infinite": true,
+            "showNavigationArrows": "mobileOnly",
+            "blockClass": "four-cols-container"
+        },
+        "children": [
+            "flex-layout.row#slide1",
+            "flex-layout.row#slide2",
+            "flex-layout.row#slide3",
+            "flex-layout.row#slide4"
+        ]
+    },
+    "flex-layout.row#slide1": {
+        "children": [
+            "flex-layout.col#col1"
+        ]
+    },
+    "flex-layout.row#slide2": {
+        "children": [
+            "flex-layout.col#col2"
+        ]
+    },
+    "flex-layout.row#slide3": {
+        "children": [
+            "flex-layout.col#col3"
+        ]
+    },
+    "flex-layout.row#slide4": {
+        "children": [
+            "flex-layout.col#col4"
+        ]
+    },
+    "flex-layout.col#col1": {
+        "props": {
+            "blockClass": "col-item-category"
+        },
+        "children": [
+            "image#col1"
+        ]
+    },
+    "flex-layout.col#col2": {
+        "props": {
+            "blockClass": "col-item-category"
+        },
+        "children": [
+            "image#col2"
+        ]
+    },
+    "flex-layout.col#col3": {
+        "props": {
+            "blockClass": "col-item-category"
+        },
+        "children": [
+            "image#col3"
+        ]
+    },
+    "flex-layout.col#col4": {
+        "props": {
+            "blockClass": "col-item-category"
+        },
+        "children": [
+            "image#col4"
+        ]
+    },
+    "image#col1": {
+        "props": {
+            "blockClass": "img-tooltip"
+        }
+    },
+    "image#col2": {
+        "props": {
+            "blockClass": "img-tooltip"
+        }
+    },
+    "image#col3": {
+        "props": {
+            "blockClass": "img-tooltip"
+        }
+    },
+    "image#col4": {
+        "props": {
+            "blockClass": "img-tooltip"
+        }
+    }
+}
